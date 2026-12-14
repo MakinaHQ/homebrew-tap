@@ -12,19 +12,19 @@ class Spellcaster < Formula
   on_macos do
     depends_on arch: :arm64
     on_arm do
-      url "https://github.com/MakinaHQ/spellcaster-releases/releases/download/spellcaster-v0.8.1/spellcaster-aarch64-apple-darwin.tar.xz#/spellcaster-0.8.1.tar.xz"
-      sha256 "fcebb4297541d29da8a57bfdbaec1a86909ae77735a7c4bde594f231464205ab"
+      url "https://github.com/MakinaHQ/spellcaster-releases/releases/download/spellcaster-v0.8.2/spellcaster-aarch64-apple-darwin.tar.xz#/spellcaster-0.8.2.tar.xz"
+      sha256 "d6de4325fd8ff7ac7fda599eacb1b3f4f237c66c74f95e2a0e7835799b2f14df"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/MakinaHQ/spellcaster-releases/releases/download/spellcaster-v0.8.1/spellcaster-aarch64-unknown-linux-gnu.tar.xz#/spellcaster-0.8.1.tar.xz"
-      sha256 "b7902dd597335d5a314e932eb6160e8d6e887aa300c9e405ba23345a29438b5d"
+      url "https://github.com/MakinaHQ/spellcaster-releases/releases/download/spellcaster-v0.8.2/spellcaster-aarch64-unknown-linux-gnu.tar.xz#/spellcaster-0.8.2.tar.xz"
+      sha256 "bbee5a157e2e05bd1add6643fc681d3e1e41cfa693675fa643263f97de209fc7"
     end
     on_intel do
-      url "https://github.com/MakinaHQ/spellcaster-releases/releases/download/spellcaster-v0.8.1/spellcaster-x86_64-unknown-linux-gnu.tar.xz#/spellcaster-0.8.1.tar.xz"
-      sha256 "7909c60d3aa4ca7bde1a2a981c87a6ad0ad24bbcde576358b642ffa94a32000e"
+      url "https://github.com/MakinaHQ/spellcaster-releases/releases/download/spellcaster-v0.8.2/spellcaster-x86_64-unknown-linux-gnu.tar.xz#/spellcaster-0.8.2.tar.xz"
+      sha256 "4007c760a5c04b2ef70971a84faedff72c8d123187361fb362910b3d21a30053"
     end
   end
 
